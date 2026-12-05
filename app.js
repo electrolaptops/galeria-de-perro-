@@ -13,7 +13,7 @@ function unDo() {
 
   const imageDiv = document.getElementById("image");
   imageDiv.style.backgroundImage = "url('')";
-  imageDiv.textContent = "Hover over an image below or focus it with the keyboard to display here.";
+  imageDiv.textContent = "Hover over a ride below or focus it with Tab to inspect in Vice City.";
 }
 
 function addTabFocus() {
