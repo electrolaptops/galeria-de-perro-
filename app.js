@@ -13,7 +13,7 @@ function unDo() {
 
   const imageDiv = document.getElementById("image");
   imageDiv.style.backgroundImage = "url('')";
-  imageDiv.textContent = "Hover over a vehicle below or use Tab to inspect Leonida street rides.";
+  imageDiv.textContent = "Hover over a scene below or press Tab to explore GTA VI.";
 }
 
 function addTabFocus() {
